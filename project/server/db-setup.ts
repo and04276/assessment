@@ -8,7 +8,16 @@ const migrations: string[] = [
     'CREATE TABLE provider (id int, name varchar(255), PRIMARY KEY (id));',
     'INSERT INTO provider (id, name) VALUES (1, "Strayer University");',
     'INSERT INTO provider (id, name) VALUES (2, "Capella University");',
-    'INSERT INTO provider (id, name) VALUES (3, "Torrens University Australia");'
+    'INSERT INTO provider (id, name) VALUES (3, "Torrens University Australia");',
+
+    `CREATE TABLE contacts (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        name VARCHAR(255),
+        email VARCHAR(255),
+        phone VARCHAR(50),
+        state VARCHAR(50),
+        company VARCHAR(255)
+      );`
 ];
 
 export const runDBMigrations = async (db: Database): Promise<Boolean> => {
