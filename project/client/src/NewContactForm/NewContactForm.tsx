@@ -33,14 +33,13 @@ export default function NewContactForm() {
         await saveContactData(contact);
       }}>
         <section>
-          <TextField variant="filled" id="name-text-field" name="name" label="Name" value={name} onChange={(evt) => {
+          <TextField data-testid="nameField" variant="filled" id="name-text-field" name="name" label="Name" value={name} onChange={(evt) => {
             setName(evt.target.value);
           }} />
         </section>
         <section>
-          <TextField variant="filled" id="email-text-field" name="email" label="Email" value={email} onChange={(evt) => {
+          <TextField  data-testid="emailField" variant="filled" id="email-text-field" name="email" label="Email" value={email} onChange={(evt) => {
             setEmail(evt.target.value);
-
           }} />
         </section>
         <Button variant="contained" type="submit">Add Contact</Button>
