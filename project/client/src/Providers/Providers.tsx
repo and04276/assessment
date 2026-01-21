@@ -25,7 +25,12 @@ export default function Providers() {
           <>
             <ListItem key={provider.id}>
               <ListItemText primary={provider.name} />
-              <Link component={RouterLink} to="/eligibility">Check Eligibility</Link>
+              {
+                provider.isOnboarded ? 
+                <Link component={RouterLink} to={provider.portalLocation} >Link to Portal</Link>
+              :
+                <Link component={RouterLink} to="/eligibility">Check Eligibility</Link>
+              }
             </ListItem>
           </>
         ))}

@@ -8,7 +8,7 @@ import ReactDOM from 'react-dom/client'
 import App from './App.tsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 import ErrorPage from './Error.tsx';
-import Providers from './Providers.tsx';
+import Providers from './Providers';
 import Contacts from './Contacts.tsx';
 import CheckEligibilityForm from './Eligibility.tsx';
 

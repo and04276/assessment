@@ -1,6 +1,6 @@
 import { Typography } from "@mui/material";
 import ContactList from "./ContactList";
-import NewContactForm from "./NewContactForm";
+import NewContactForm from "./NewContactForm/NewContactForm";
 
 export default function Contacts() {
   return (

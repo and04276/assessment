@@ -3,6 +3,8 @@ import { db } from './db-setup';
 export interface Provider {
   id: number;
   name: string;
+  isOnboarded: boolean;
+  portalLocation: string;
 }
 
 export const getAllProviders = async (): Promise<Provider[]> => {

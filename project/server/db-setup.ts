@@ -5,10 +5,10 @@ import fs from 'fs';
 import path from 'path';
 
 const migrations: string[] = [
-    'CREATE TABLE provider (id int, name varchar(255), PRIMARY KEY (id));',
-    'INSERT INTO provider (id, name) VALUES (1, "Strayer University");',
-    'INSERT INTO provider (id, name) VALUES (2, "Capella University");',
-    'INSERT INTO provider (id, name) VALUES (3, "Torrens University Australia");',
+    'CREATE TABLE provider (id int, name varchar(255), isOnboarded boolean, portalLocation varchar(255), PRIMARY KEY (id));',
+    'INSERT INTO provider (id, name, isOnboarded, portalLocation) VALUES (1, "Strayer University", true, "https://www.strayer.edu/");',
+    'INSERT INTO provider (id, name, isOnboarded, portalLocation) VALUES (2, "Capella University", false, null);',
+    'INSERT INTO provider (id, name, isOnboarded, portalLocation) VALUES (3, "Torrens University Australia", false, null);',
 
     `CREATE TABLE contacts (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
